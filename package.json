@@ -1,6 +1,6 @@
 {
   "name": "overwing-openclaw",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "OpenClaw plugin: Overwing's send gate on every outbound message, reply and tool call. Shadow mode by default; pays per check with an API key, an x402 wallet (ClawRouter's works), or the free allowance.",
   "type": "module",
   "main": "dist/index.js",
@@ -67,11 +67,11 @@
   "dependencies": {
     "@x402/evm": "^2.9.0",
     "@x402/fetch": "^2.9.0",
-    "viem": "^2.39.3"
+    "viem": "^2.58.13"
   },
   "devDependencies": {
-    "tsup": "^8.0.0",
-    "typescript": "^5.7.0",
-    "@types/node": "^22.0.0"
+    "@types/node": "^22.0.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.7.0"
   }
 }
