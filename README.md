@@ -1,6 +1,6 @@
 # overwing-openclaw
 
-The [Overwing](https://overwing.ai/gate) send gate as an [OpenClaw](https://openclaw.ai) plugin. Every outbound message, every reply to a person and every send-tool call is checked before it goes: personal data that does not belong to the recipient, confidential leaks, toxicity, self-harm, sexual content, severity. One recommended action per message: allow, redact, review or block.
+From [Overwing](https://overwing.ai), the makers of [Harrier](https://overwing.ai/harrier) agent swarm defense: the [send gate](https://overwing.ai/gate) as an [OpenClaw](https://openclaw.ai) plugin. Every outbound message, every reply to a person and every send-tool call is checked before it goes: personal data that does not belong to the recipient, confidential leaks, toxicity, self-harm, sexual content, severity. One recommended action per message: allow, redact, review or block.
 
 It runs in **shadow mode** until you say otherwise: it checks, it logs, it changes nothing. `/overwing stats` shows what it would have stopped.
 
